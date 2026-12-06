@@ -1,0 +1,20 @@
+{
+  "name": "unipath",
+  "package": "Unipath",
+  "version": "1.0.0",
+  "title": "مكتبة unipath — مكتبة unipath للغة APL للغة APL",
+  "description": "مكتبة unipath للغة APL. كلمات عربية للغة APL تلف حزمة unipath.",
+  "entry": "unipath_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Unipath"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unipath"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unipath"
+}
