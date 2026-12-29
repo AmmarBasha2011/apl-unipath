@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة unipath للغة APL
 
 مكتبة unipath للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `unipath`.
